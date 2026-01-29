@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Registration</title>
+</head>
+<body>
+    <form>
+        <div class="container">
+            <h2>Registration</h2>
+            <p>Please kindly fill in this form to register.</p>
+            <label for="uname"><b>Username</b></label>
+            <input 
+                type="text"
+                id="uname"
+                name="uname"
+                placeholder="Enter username"
+                required
+            >
+            <label for="pwd"><b>Password</b></label>
+            <input
+                type="password"
+                id="pwd"
+                name="pwd"
+                placeholder="Enter password"
+                required
+            >
+            <label for="email"><b>Email</b></label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter email"
+                required
+            >
+            <label for="telephone"><b>Phone number</b></label>
+            <input
+                type="tel"
+                id="telephone"
+                name="telephone"
+                placeholder="Enter phone number"
+                required
+            >
+            <label><b>Gender</b></label>
+            <div class="gender">
+                <label for="male"><b>Male</b></label>
+                <input 
+                    type="radio"
+                    id="male"
+                    name="gender"
+                    value="male"
+                    required
+                >
+                <label for="female"><b>Female</b></label>
+                <input 
+                    type="radio"
+                    id="female"
+                    name="gender"
+                    value="female"
+                    required
+                >
+            </div>
+            <label for="location"><b>Choose City</b></label>
+            <select 
+                name="location"
+                id="location"
+                size="6"
+            >
+                <option value="Phnom-Penh">Phnom Penh</option>
+                <option value="Siem-Reap">Siem Reap</option>
+                <option value="Sihanoukville">Preah Sihanouk</option>
+                <option value="Battambang">Battambang</option>
+                <option value="Kampot">Kampot</option>
+                <option value="Kep">Kep</option>
+                <option value="Kampong-Cham">Kampong Cham</option>
+                <option value="Poipet">Poipet</option>
+                <option value="Banteay-Meanchey">Banteay Meanchey</option>
+                <option value="Kampong-Chhnang">Kampong Chhnang</option>
+                <option value="Kandal">Kandal</option>
+                <option value="Koh-Kong">Koh Kong</option>
+                <option value="Kratie">Kratie</option>
+                <option value="Mondulkiri">Mondulkiri</option>
+                <option value="Oddar-Meanchey">Oddar-Meanchey</option>
+                <option value="Palin">Palin</option>
+                <option value="Preah-Vihear">Preah Vihear</option>
+                <option value="Prey-Veng">Prey Veng</option>
+                <option value="Pursat">Pursat</option>
+                <option value="Ratanakiri">Ratanakiri</option>
+                <option value="Stung-Treng">Stung Treng</option>
+                <option value="Svay-Reing">Svay Reing</option>
+                <option value="Takeo">Takeo</option>
+                <option value="Tboung-Khmum">Tboung Khmum</option>
+                <br>
+            </select>
+            <button type="submit" class="register-btn">Register</button>
+        </div>
+        <p>Already have an account? <a href="#">Log in</a></p>
+    </form>
+    
+</body>
+</html>
